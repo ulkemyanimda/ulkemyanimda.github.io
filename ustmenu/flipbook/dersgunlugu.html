@@ -662,10 +662,54 @@
         desc:"Atık malzemelerden bir hedef oyunu yapıp puan topladık.",
         dates:["21 Kasım", "22 Kasım"] },
       { name:"Kırk Yama ile Dönüşüm", teacher:"Fadime Yaşa",
-        desc:"Anadolu kültüründe tasarruflu olmanın önemini konuştuk",
+        desc:"",
         dates:["22 Kasım"] }
     ]
   };
+
+  // 23 – 29 Kasım haftasının verisi (atölye haftasından sonra; linkler 9. hafta)
+  const BASLANGIC_W9 = {
+    goal:"Okulun bölümlerini öğrenmek, “Burası neresi?” diye sormak, -da/-de ve “var” ile bir yerde ne olduğunu söylemek, Öğretmenler Günü'nde öğretmenimizi Türkçe kutlamak.",
+    words:["sınıf", "kütüphane", "spor salonu", "öğretmenler odası", "bahçe", "kantin", "Burası neresi? – Burası kütüphane.", "Kütüphanede kitaplar var.", "Sınıfta ne var? – Sınıfta sıralar var.", "Öğretmenim", "Öğretmenler Gününüz kutlu olsun, öğretmenim!"],
+    materialUrl:"https://materyalfabrikasi.github.io/preview/9.haftabaslangic/index.html" };
+  const TEMEL_W9 = {
+    goal:"Okulun bölümlerinde neler yaptığımızı “okuruz, oynarız” gibi geniş zamanla anlatmak, ortak alanlarda nelerin yasak, nelerin serbest olduğunu söylemek ve sıra, zaman, temizlik kurallarını öğrenmek.",
+    words:["laboratuvar", "Kütüphanede kitap okuruz.", "Laboratuvarda deney yaparız.", "Kantinde simit alırız.", "Koridorda koşmak yasak.", "Bahçede koşmak serbest.", "Kantinde sıraya gireriz.", "Sırada itişmeyiz.", "Zil çalınca sınıfa döneriz.", "Çöpleri çöp kutusuna atarız.", "nöbetçi öğretmen", "bayrak töreni"],
+    materialUrl:"https://materyalfabrikasi.github.io/preview/9.haftatemel/index.html" };
+  const ORTA_W9 = {
+    goal:"Okuldaki kulüp, kurs ve atölyeleri tanıtmak, ilgi alanlarımızı ve bir kulübe katılma amacımızı “-mak için” ile anlatmak, kendimizi arkadaşlarımızla “ise” ve “ikisi de” kullanarak karşılaştırmak.",
+    words:["kulüp", "kurs", "atölye", "Sanata ilgi duyuyorum.", "Satranç oynamayı seviyorum.", "Kodlama öğrenmek için robotik kulübüne yazıldım.", "Elif sanata ilgi duyuyor, Can ise spora.", "İkisi de müzik dinlemeyi seviyor.", "Bize katılmak ister misin?", "Seni de bekliyoruz!", "Kaçırma!"],
+    materialUrl:"https://materyalfabrikasi.github.io/preview/9.haftaorta/index.html" };
+  const SEED_DATA_WEEK9 = [
+    { age:"tohum", ageLabel:"Tohum", level:"Farkındalık",
+      goal:"Okulun bölümlerini ve okuldaki eşyaları görsellerle tanımak, zil sesiyle ders ve teneffüsü canlandırmak, bir okul gününü “Günaydın!”dan “Hoşça kal!”a kadar sıralamak.",
+      words:["okul", "sınıf", "bahçe", "oyun alanı", "sıra", "tahta", "kalem", "salıncak", "kaydırak", "Günaydın!", "Ders başladı.", "Teneffüs!", "Afiyet olsun!", "Hoşça kal!"],
+      materialUrl:"https://materyalfabrikasi.github.io/preview/9.haftafarkindalik/index.html" },
+    { age:"tohum", ageLabel:"Tohum", level:"Hazırlık",
+      goal:"Okulun bölümlerini ve okul eşyalarını adlandırmak, “Burası neresi?” ve “Burada ne var?” sorularına “Burası sınıf.”, “Burada kalem var.” gibi kısa cevaplar vermek.",
+      words:["Burası neresi?", "Burası sınıf.", "sınıf / koridor", "bahçe / kantin", "Burada ne var?", "Burada kalem var.", "kitap", "defter", "silgi", "çanta", "Aferin!", "Harika!"],
+      materialUrl:"https://materyalfabrikasi.github.io/preview/9.haftahazirlik/index.html" },
+    { age:"filiz", ageLabel:"Filiz", level:"Başlangıç", ...BASLANGIC_W9 },
+    { age:"filiz", ageLabel:"Filiz", level:"Temel", ...TEMEL_W9 },
+    { age:"filiz", ageLabel:"Filiz", level:"Orta", ...ORTA_W9 },
+    { age:"fidan", ageLabel:"Fidan", level:"Başlangıç", ...BASLANGIC_W9 },
+    { age:"fidan", ageLabel:"Fidan", level:"Temel", ...TEMEL_W9 },
+    { age:"fidan", ageLabel:"Fidan", level:"Orta", ...ORTA_W9 },
+    { age:"cinar", ageLabel:"Çınar", level:"Başlangıç", ...BASLANGIC_W9 },
+    { age:"cinar", ageLabel:"Çınar", level:"Temel", ...TEMEL_W9 },
+    { age:"cinar", ageLabel:"Çınar", level:"Orta", ...ORTA_W9 },
+    { age:"cinar", ageLabel:"Çınar", level:"İleri",
+      goal:"Eğitim hakkını tartışıp görüşlerimizi edilgen yapılarla ifade etmek, yurt dışında Türkçe eğitimi veren kurumları tanımak ve okul dışında öğrenmenin değerini “-masına rağmen” ile değerlendirmek.",
+      words:["eğitim hakkı", "Çocuk Hakları Sözleşmesi", "Okullar açılır.", "Dersler verilir.", "Bu hak tanınmalıdır.", "Türkiye Maarif Vakfı", "Yunus Emre Enstitüsü", "YTB", "müze", "sergi", "kültürel gezi", "Yurt dışında yaşamamıza rağmen Türkçe öğreniyoruz.", "Bence …, çünkü …", "Öte yandan …"],
+      materialUrl:"https://materyalfabrikasi.github.io/preview/9.haftaileri/index.html" }
+  ];
+
+  // 30 Kasım – 6 Aralık haftasının verisi
+  // İçerik 9. haftayla aynı; yalnızca materyal bağlantıları 10. haftaya yönlendirilir.
+  const SEED_DATA_WEEK10 = JSON.parse(JSON.stringify(SEED_DATA_WEEK9)).map(card => ({
+    ...card,
+    materialUrl: card.materialUrl.replace('/preview/9.hafta', '/preview/10.hafta')
+  }));
 
   const WEEKS = [
     { id:"2026-09-21", label:"21 – 27 Eylül", seed:SEED_DATA },
@@ -676,7 +720,9 @@
     { id:"2026-10-26", label:"26 Ekim – 1 Kasım", seed:SEED_DATA_WEEK6 },
     { id:"2026-11-02", label:"2 – 8 Kasım", seed:SEED_DATA_WEEK7 },
     { id:"2026-11-09", label:"9 – 15 Kasım", seed:SEED_DATA_WEEK8 },
-    { id:"2026-11-16", label:"16 – 22 Kasım", seed:[], workshop:WORKSHOP_WEEK_KASIM }
+    { id:"2026-11-16", label:"16 – 22 Kasım", seed:[], workshop:WORKSHOP_WEEK_KASIM },
+    { id:"2026-11-23", label:"23 – 29 Kasım", seed:SEED_DATA_WEEK9 },
+    { id:"2026-11-30", label:"30 Kasım – 6 Aralık", seed:SEED_DATA_WEEK10 }
   ];
   let currentWeekIndex = WEEKS.length - 1; // Sayfa her zaman en yeni haftayla açılır.
   const STORAGE_PREFIX = 'turkce-gunlugum-cards-v2-';
