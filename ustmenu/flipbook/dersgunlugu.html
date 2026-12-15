@@ -711,6 +711,50 @@
     materialUrl: card.materialUrl.replace('/preview/9.hafta', '/preview/10.hafta')
   }));
 
+  // 7 – 13 Aralık haftasının verisi
+  const BASLANGIC_W11 = {
+    goal:"Sınıf ve okul eşyalarını öğrenmek, “Bu ne?” ve “Kaç tane?” diye sormak, eşyaların rengini ve şeklini söylemek, Türk okullarındaki sınıf kurallarını tanımak.",
+    words:["tahta / sıra / masa / sandalye", "kitap / defter / kalem / silgi / çanta", "Bu ne? – Bu bir defter.", "Sınıfta kaç sıra var? – Yirmi sıra var.", "Çantamda iki kalem var.", "Tahta ne renk? – Tahta yeşil.", "kırmızı / sarı / mavi / yeşil", "turuncu / mor / beyaz / siyah", "kare / üçgen / daire / dikdörtgen", "sınıf başkanı", "nöbetçi öğrenci", "Öğretmenim!"],
+    materialUrl:"https://materyalfabrikasi.github.io/preview/11.haftabaslangic/index.html" };
+  const TEMEL_W11 = {
+    goal:"Sınıf eşyalarını ve ne için kullanıldıklarını “-la / -le” ile anlatmak, sınıf kurallarını “-malıyız / -mamalıyız” ile söylemek, sınıftaki görevleri ve haftalık görev dağılımını anlatmak.",
+    words:["yazı tahtası / pano / harita", "cetvel / pergel", "Cetvelle düz çizgi çizeriz.", "Pergelle daire çizeriz.", "Derse zamanında gelmeliyiz.", "Sınıfı temiz tutmalıyız.", "Sınıfta koşmamalıyız.", "Sıralara yazı yazmamalıyız.", "nöbetçi öğrenci / sınıf başkanı", "Bugün nöbetçi benim.", "Salı günü tahtayı kim siliyor?", "Çiçekleri Can suluyor."],
+    materialUrl:"https://materyalfabrikasi.github.io/preview/11.haftatemel/index.html" };
+  const ORTA_W11 = {
+    goal:"Ülkem Yanımda ve Materyal Fabrikası'nı Türkçe öğrenme araçları olarak tanımak, nasıl öğrendiğimizi “-arak, sayesinde, -ınca” ile anlatmak, öğrenme yollarını karşılaştırıp bize en uygun olanı seçmek.",
+    words:["Ülkem Yanımda", "Materyal Fabrikası", "Kelime Hazinem", "81 İli Tanıyorum", "Kelime Treni'ni oynayarak yeni kelimeler öğreniyorum.", "Tekerlemeler sayesinde telaffuzum gelişti.", "Şarkı dinleyince daha kolay hatırlıyorum.", "görerek / dinleyerek / yaparak öğrenmek", "Elif görerek öğreniyor, Can ise dinleyerek.", "Bana göre en iyi yol …"],
+    materialUrl:"https://materyalfabrikasi.github.io/preview/11.haftaorta/index.html" };
+  const SEED_DATA_WEEK11 = [
+    { age:"tohum", ageLabel:"Tohum", level:"Farkındalık",
+      goal:"Daire ve kareyi kırmızı, mavi ve sarı renkleriyle birlikte tanımak; “Kırmızı daire.”, “Mavi kare.” gibi ifadeleri duyup doğru şekli bulmak ve bunu bayram şekerleri, çini tabaklar ve Kapadokya balonlarıyla oynayarak yapmak.",
+      words:["daire", "kare", "kırmızı", "mavi", "sarı", "Kırmızı daire.", "Mavi kare.", "Sarı daire.", "lokum", "akide şekeri", "çini", "Kapadokya", "balon", "Aferin!"],
+      materialUrl:"https://materyalfabrikasi.github.io/preview/11.haftafarkindalik/index.html" },
+    { age:"tohum", ageLabel:"Tohum", level:"Hazırlık",
+      goal:"Sınıf eşyalarını adlandırmak, “Bu ne?”, “Ne renk?”, “Kaç tane?” diye sorup “Bu kalem.”, “Kırmızı kalem.”, “Üç kitap var.” gibi kısa cevaplar vermek.",
+      words:["kalem", "silgi", "kitap", "Bu ne? – Bu kalem.", "Ne renk? – Kırmızı kalem.", "Kaç tane?", "Kaç kalem var? – Üç kalem var.", "bir, iki, üç, dört, beş", "Bana iki kalem ver.", "kırtasiye", "Teşekkürler!", "Harika!"],
+      materialUrl:"https://materyalfabrikasi.github.io/preview/11.haftahazirlik/index.html" },
+    { age:"filiz", ageLabel:"Filiz", level:"Başlangıç", ...BASLANGIC_W11 },
+    { age:"filiz", ageLabel:"Filiz", level:"Temel", ...TEMEL_W11 },
+    { age:"filiz", ageLabel:"Filiz", level:"Orta", ...ORTA_W11 },
+    { age:"fidan", ageLabel:"Fidan", level:"Başlangıç", ...BASLANGIC_W11 },
+    { age:"fidan", ageLabel:"Fidan", level:"Temel", ...TEMEL_W11 },
+    { age:"fidan", ageLabel:"Fidan", level:"Orta", ...ORTA_W11 },
+    { age:"cinar", ageLabel:"Çınar", level:"Başlangıç", ...BASLANGIC_W11 },
+    { age:"cinar", ageLabel:"Çınar", level:"Temel", ...TEMEL_W11 },
+    { age:"cinar", ageLabel:"Çınar", level:"Orta", ...ORTA_W11 },
+    { age:"cinar", ageLabel:"Çınar", level:"İleri",
+      goal:"Yapay zekânın eğitimdeki yerini etik ve sorumluluk açısından tartışmak, dijital öğrenme ortamlarının katkılarını ve risklerini değerlendirmek, görüşlerimizi “-sa bile, -dığı sürece, bir yandan … öte yandan” ile savunmak.",
+      words:["yapay zekâ", "etik", "sorumluluk", "veri gizliliği", "dijital ayak izi", "dijital bağımlılık", "dijital kimlik", "kendi hızında öğrenmek", "Yapay zekâ ödevimi yapsa bile ben öğrenmiş olmam.", "Bilinçli kullandığımız sürece teknoloji faydalıdır.", "Bir yandan …, öte yandan …", "Sonuç olarak …"],
+      materialUrl:"https://materyalfabrikasi.github.io/preview/11.haftaileri/index.html" }
+  ];
+
+  // 14 – 20 Aralık haftasının verisi
+  // İçerik 11. haftayla aynı; yalnızca materyal bağlantıları 12. haftaya yönlendirilir.
+  const SEED_DATA_WEEK12 = JSON.parse(JSON.stringify(SEED_DATA_WEEK11)).map(card => ({
+    ...card,
+    materialUrl: card.materialUrl.replace('/preview/11.hafta', '/preview/12.hafta')
+  }));
+
   const WEEKS = [
     { id:"2026-09-21", label:"21 – 27 Eylül", seed:SEED_DATA },
     { id:"2026-09-28", label:"28 Eylül – 4 Ekim", seed:SEED_DATA_WEEK2 },
@@ -722,7 +766,9 @@
     { id:"2026-11-09", label:"9 – 15 Kasım", seed:SEED_DATA_WEEK8 },
     { id:"2026-11-16", label:"16 – 22 Kasım", seed:[], workshop:WORKSHOP_WEEK_KASIM },
     { id:"2026-11-23", label:"23 – 29 Kasım", seed:SEED_DATA_WEEK9 },
-    { id:"2026-11-30", label:"30 Kasım – 6 Aralık", seed:SEED_DATA_WEEK10 }
+    { id:"2026-11-30", label:"30 Kasım – 6 Aralık", seed:SEED_DATA_WEEK10 },
+    { id:"2026-12-07", label:"7 – 13 Aralık", seed:SEED_DATA_WEEK11 },
+    { id:"2026-12-14", label:"14 – 20 Aralık", seed:SEED_DATA_WEEK12 }
   ];
   let currentWeekIndex = WEEKS.length - 1; // Sayfa her zaman en yeni haftayla açılır.
   const STORAGE_PREFIX = 'turkce-gunlugum-cards-v2-';
